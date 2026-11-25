@@ -128,6 +128,13 @@ def answer(question: str, chunk_size: int | None = None, k: int | None = None,
     chunk_size = chunk_size or cfg["default_chunk_size"]
     k = k or cfg["top_k"]
     passages = retrieve(question, chunk_size, k)
+    return generate_from_passages(question, passages, cfg)
+
+
+def generate_from_passages(question: str, passages: list[dict], cfg: dict | None = None) -> dict:
+    """已有检索结果时只做生成(界面先展示片段,LLM 出错时片段仍可见)。"""
+    cfg = cfg or load_config()
+    passages = [dict(p) for p in passages]  # 不修改调用方的列表
     raw = call_llm(build_messages(question, passages), cfg)
 
     refused = is_refusal(raw)

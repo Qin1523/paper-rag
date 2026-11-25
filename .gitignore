@@ -10,3 +10,4 @@ chroma_db/
 data/papers/*.pdf
 data/pages.jsonl
 data/chunks/
+.claude/

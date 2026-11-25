@@ -1,0 +1,9 @@
+[client]
+# 页面上只显示通用错误信息,堆栈只打到终端
+showErrorDetails = "none"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
