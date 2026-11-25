@@ -16,9 +16,21 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import get_embedder, load_config, resolve  # noqa: E402
 
 
+_CONFIG_PATH: str | None = None
+
+
+def configure(config_path: str | None) -> None:
+    """切换配置文件(评测脚本的 --config 用),并清空缓存的配置与 collection。"""
+    global _CONFIG_PATH
+    _CONFIG_PATH = config_path
+    _cfg.cache_clear()
+    _client.cache_clear()
+    get_collection.cache_clear()
+
+
 @lru_cache(maxsize=1)
 def _cfg() -> dict:
-    return load_config()
+    return load_config(_CONFIG_PATH)
 
 
 @lru_cache(maxsize=1)
