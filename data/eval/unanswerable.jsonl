@@ -1,0 +1,8 @@
+{"qid": "u01", "question": "What is the boiling point of water at the summit of Mount Everest?", "type": "off-topic"}
+{"qid": "u02", "question": "Which restaurant do the LoFTR authors recommend in Hangzhou?", "type": "off-topic"}
+{"qid": "u03", "question": "How many citations did the 3D Gaussian Splatting paper receive in 2025?", "type": "outside-corpus-fact"}
+{"qid": "u04", "question": "What GPU price in US dollars did the Instant-NGP authors pay for their hardware?", "type": "outside-corpus-fact"}
+{"qid": "u05", "question": "Which paper in this collection won the Turing Award?", "type": "false-premise"}
+{"qid": "u06", "question": "What PSNR does Zip-NeRF achieve on the KITTI-360 dataset?", "type": "plausible-but-absent"}
+{"qid": "u07", "question": "How does SuperGlue handle LiDAR point clouds as input?", "type": "false-premise"}
+{"qid": "u08", "question": "What learning rate schedule does COLMAP use to train its neural network?", "type": "false-premise"}
