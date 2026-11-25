@@ -8,3 +8,4 @@ __pycache__/
 # large / copyrighted artifacts
 chroma_db/
 data/papers/*.pdf
+data/pages.jsonl

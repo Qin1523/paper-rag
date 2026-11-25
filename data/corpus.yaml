@@ -1,0 +1,111 @@
+# 语料清单(待用户确认)。标题与链接已于 2026-11-25 通过 arXiv API / HAL API / CVF 页面核对。
+# paper_id = 文件名 = 年份_第一作者_短标题;PDF 不进 git,用 scripts/download_papers.py 下载。
+papers:
+  - paper_id: 2000_Triggs_BundleAdjustment
+    title: "Bundle Adjustment -- A Modern Synthesis"
+    source: https://inria.hal.science/inria-00548290
+    pdf_url: https://inria.hal.science/inria-00548290/document
+  - paper_id: 2016_Schonberger_SfMRevisited
+    title: "Structure-From-Motion Revisited"
+    source: https://openaccess.thecvf.com/content_cvpr_2016/html/Schonberger_Structure-From-Motion_Revisited_CVPR_2016_paper.html
+    pdf_url: https://openaccess.thecvf.com/content_cvpr_2016/papers/Schonberger_Structure-From-Motion_Revisited_CVPR_2016_paper.pdf
+  - paper_id: 2018_Yao_MVSNet
+    title: "MVSNet: Depth Inference for Unstructured Multi-view Stereo"
+    source: https://arxiv.org/abs/1804.02505
+    pdf_url: https://arxiv.org/pdf/1804.02505
+  - paper_id: 2019_Sarlin_SuperGlue
+    title: "SuperGlue: Learning Feature Matching with Graph Neural Networks"
+    source: https://arxiv.org/abs/1911.11763
+    pdf_url: https://arxiv.org/pdf/1911.11763
+  - paper_id: 2020_Mildenhall_NeRF
+    title: "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis"
+    source: https://arxiv.org/abs/2003.08934
+    pdf_url: https://arxiv.org/pdf/2003.08934
+  - paper_id: 2020_Martin-Brualla_NeRF-W
+    title: "NeRF in the Wild: Neural Radiance Fields for Unconstrained Photo Collections"
+    source: https://arxiv.org/abs/2008.02268
+    pdf_url: https://arxiv.org/pdf/2008.02268
+  - paper_id: 2020_Yu_pixelNeRF
+    title: "pixelNeRF: Neural Radiance Fields from One or Few Images"
+    source: https://arxiv.org/abs/2012.02190
+    pdf_url: https://arxiv.org/pdf/2012.02190
+  - paper_id: 2021_Wang_NeRF--
+    title: "NeRF--: Neural Radiance Fields Without Known Camera Parameters"
+    source: https://arxiv.org/abs/2102.07064
+    pdf_url: https://arxiv.org/pdf/2102.07064
+  - paper_id: 2021_Barron_Mip-NeRF
+    title: "Mip-NeRF: A Multiscale Representation for Anti-Aliasing Neural Radiance Fields"
+    source: https://arxiv.org/abs/2103.13415
+    pdf_url: https://arxiv.org/pdf/2103.13415
+  - paper_id: 2021_Sun_LoFTR
+    title: "LoFTR: Detector-Free Local Feature Matching with Transformers"
+    source: https://arxiv.org/abs/2104.00680
+    pdf_url: https://arxiv.org/pdf/2104.00680
+  - paper_id: 2021_Lin_BARF
+    title: "BARF: Bundle-Adjusting Neural Radiance Fields"
+    source: https://arxiv.org/abs/2104.06405
+    pdf_url: https://arxiv.org/pdf/2104.06405
+  - paper_id: 2021_Wang_NeuS
+    title: "NeuS: Learning Neural Implicit Surfaces by Volume Rendering for Multi-view Reconstruction"
+    source: https://arxiv.org/abs/2106.10689
+    pdf_url: https://arxiv.org/pdf/2106.10689
+  - paper_id: 2021_Deng_DS-NeRF
+    title: "Depth-supervised NeRF: Fewer Views and Faster Training for Free"
+    source: https://arxiv.org/abs/2107.02791
+    pdf_url: https://arxiv.org/pdf/2107.02791
+  - paper_id: 2021_Barron_Mip-NeRF360
+    title: "Mip-NeRF 360: Unbounded Anti-Aliased Neural Radiance Fields"
+    source: https://arxiv.org/abs/2111.12077
+    pdf_url: https://arxiv.org/pdf/2111.12077
+  - paper_id: 2021_Yu_Plenoxels
+    title: "Plenoxels: Radiance Fields without Neural Networks"
+    source: https://arxiv.org/abs/2112.05131
+    pdf_url: https://arxiv.org/pdf/2112.05131
+  - paper_id: 2021_Turki_Mega-NeRF
+    title: "Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs"
+    source: https://arxiv.org/abs/2112.10703
+    pdf_url: https://arxiv.org/pdf/2112.10703
+  - paper_id: 2022_Mueller_Instant-NGP
+    title: "Instant Neural Graphics Primitives with a Multiresolution Hash Encoding"
+    source: https://arxiv.org/abs/2201.05989
+    pdf_url: https://arxiv.org/pdf/2201.05989
+  - paper_id: 2022_Tancik_Block-NeRF
+    title: "Block-NeRF: Scalable Large Scene Neural View Synthesis"
+    source: https://arxiv.org/abs/2202.05263
+    pdf_url: https://arxiv.org/pdf/2202.05263
+  - paper_id: 2022_Chen_TensoRF
+    title: "TensoRF: Tensorial Radiance Fields"
+    source: https://arxiv.org/abs/2203.09517
+    pdf_url: https://arxiv.org/pdf/2203.09517
+  - paper_id: 2023_Tancik_Nerfstudio
+    title: "Nerfstudio: A Modular Framework for Neural Radiance Field Development"
+    source: https://arxiv.org/abs/2302.04264
+    pdf_url: https://arxiv.org/pdf/2302.04264
+  - paper_id: 2023_Barron_Zip-NeRF
+    title: "Zip-NeRF: Anti-Aliased Grid-Based Neural Radiance Fields"
+    source: https://arxiv.org/abs/2304.06706
+    pdf_url: https://arxiv.org/pdf/2304.06706
+  - paper_id: 2023_Li_Neuralangelo
+    title: "Neuralangelo: High-Fidelity Neural Surface Reconstruction"
+    source: https://arxiv.org/abs/2306.03092
+    pdf_url: https://arxiv.org/pdf/2306.03092
+  - paper_id: 2023_Kerbl_3DGS
+    title: "3D Gaussian Splatting for Real-Time Radiance Field Rendering"
+    source: https://arxiv.org/abs/2308.04079
+    pdf_url: https://arxiv.org/pdf/2308.04079
+  - paper_id: 2023_Wang_DUSt3R
+    title: "DUSt3R: Geometric 3D Vision Made Easy"
+    source: https://arxiv.org/abs/2312.14132
+    pdf_url: https://arxiv.org/pdf/2312.14132
+  - paper_id: 2024_Huang_2DGS
+    title: "2D Gaussian Splatting for Geometrically Accurate Radiance Fields"
+    source: https://arxiv.org/abs/2403.17888
+    pdf_url: https://arxiv.org/pdf/2403.17888
+  - paper_id: 2024_Leroy_MASt3R
+    title: "Grounding Image Matching in 3D with MASt3R"
+    source: https://arxiv.org/abs/2406.09756
+    pdf_url: https://arxiv.org/pdf/2406.09756
+  - paper_id: 2024_Pan_GLOMAP
+    title: "Global Structure-from-Motion Revisited"
+    source: https://arxiv.org/abs/2407.20219
+    pdf_url: https://arxiv.org/pdf/2407.20219
