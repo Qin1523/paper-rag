@@ -9,3 +9,4 @@ __pycache__/
 chroma_db/
 data/papers/*.pdf
 data/pages.jsonl
+data/chunks/

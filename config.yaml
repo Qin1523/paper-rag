@@ -4,6 +4,7 @@ paths:
   papers_dir: data/papers
   corpus_file: data/corpus.yaml       # 语料清单(标题 + 来源链接)
   pages_file: data/pages.jsonl
+  chunks_dir: data/chunks              # chunks_c{size}.jsonl
   chroma_dir: chroma_db
   qa_file: data/eval/qa.jsonl
   unanswerable_file: data/eval/unanswerable.jsonl

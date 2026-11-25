@@ -1,0 +1,4 @@
+chunk_size,overlap_tokens,n_chunks,mean_tokens,max_tokens,over_size
+200,24,3239,176.5,235,60
+400,48,1606,348.4,468,76
+800,96,866,624.2,934,80

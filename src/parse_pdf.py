@@ -31,7 +31,9 @@ REPEAT_RATIO = 0.3             # 在 ≥30% 页面重复出现的边缘行视为
 
 RE_PAGE_NUM = re.compile(r"^\s*(page\s*)?\d{1,4}(\s*(/|of)\s*\d{1,4})?\s*$", re.I)
 RE_ARXIV_STAMP = re.compile(r"arXiv:\d{4}\.\d{4,5}(v\d+)?\s*\[", re.I)
-RE_HYPHEN_BREAK = re.compile(r"(\w)-\n(\w)")
+RE_HYPHEN_BREAK = re.compile(r"(\w)-[ \t]*\n[ \t]*(\w)")
+# LaTeX 图(latexit)嵌入的 base64 串会漏进文本层,形如 'sha1_base64="..."' 或 '...">AC4nicjV...'
+RE_B64_BLOB = re.compile(r"\S*[A-Za-z0-9+/=]{40,}\S*")
 RE_SPACES = re.compile(r"[ \t ]+")
 RE_HAS_LETTER = re.compile(r"[^\W\d_]")  # 任意语言的字母
 
@@ -105,6 +107,7 @@ def clean_block(text: str) -> str:
     text = "\n".join(ln for ln in text.splitlines() if RE_HAS_LETTER.search(ln))
     text = RE_HYPHEN_BREAK.sub(r"\1\2", text)   # "recon-\nstruction" → "reconstruction"
     text = text.replace("\n", " ")
+    text = RE_B64_BLOB.sub(" ", text)
     return RE_SPACES.sub(" ", text).strip()
 
 
