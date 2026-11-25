@@ -1,0 +1,10 @@
+# secrets
+.env
+# environments / caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# large / copyrighted artifacts
+chroma_db/
+data/papers/*.pdf
