@@ -18,7 +18,7 @@ PDF → 按页文本 → 分块(200/400/800) → bge-m3 向量 → Chroma(每种
 
 ```bash
 # 1. 获取代码并建立虚拟环境
-git clone <本仓库地址> paper-rag && cd paper-rag
+git clone https://github.com/Qin1523/paper-rag.git paper-rag && cd paper-rag
 python3.12 -m venv .venv && source .venv/bin/activate
 
 # 2. 安装依赖(版本已锁定)
